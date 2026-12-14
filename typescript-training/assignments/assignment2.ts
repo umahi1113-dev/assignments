@@ -19,7 +19,7 @@
 // Marks	86	88	84	95	73	90
 
 
-let semesters: (string | number)[][][] = [
+let semesters = [
     //Semester 1
     [
         ["Mathematics I", 78],
