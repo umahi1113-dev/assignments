@@ -50,7 +50,7 @@ function evaluateLoan(
             720,            // creditScore
             50000.0,        // income
             true,           // is Employed
-            45.0            // debtToIncomeRatio
+            35.0            // debtToIncomeRatio
         );
 
 
