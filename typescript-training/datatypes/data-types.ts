@@ -184,11 +184,15 @@ logoutAndCloseBrowser();
 
 //ES6 Datatypes (Set, Map, Date)
 
+// if we not known the exact values before we use this ES6 Datatypes
+
 //Set =>  Set represents a collection of unique values. 
 //Map =>  Map represents a collection of key-value pairs. 
 //Date => Date represents a specific point in time. 
 
 //Set =>  Set represents a collection of unique values. 
+// Set is same as array 
+
 let empIds: Set<number> = new Set();
 empIds.add(1234);
 empIds.add(1235);
@@ -198,6 +202,7 @@ empIds.add(1234);
 console.log(empIds);
 
 //Map =>  Map represents a collection of key-value pairs. 
+//Map is same as object/
 
 let empDataMap: Map<string, number | string | boolean> = new Map();
 empDataMap.set("id", 1234);
