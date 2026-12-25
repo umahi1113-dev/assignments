@@ -40,6 +40,8 @@ for(let i=1; i<=10; i++){
 }
 
 //2. while loop
+//when we don't know the number of iterations to be needed
+//while loop acts as a infinite loop
 
 // Syntax :
 // while(condition-to-start){

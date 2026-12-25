@@ -30,6 +30,7 @@ logoutAndCloseBrowser();
 
 
 function launchBrowserAndLogin(browser) {
+    //when the data is placed in launchBrowserAndLogin(parameter)
     console.log(`Launch the ${browser} Browser`);
     console.log("Enter the URL: https://www.uat.icici.com/");
     console.log("Enter the username as 'Bharath' and password as 'Bharath@123'");

@@ -19,6 +19,7 @@
 //1.If-else conditional statement 
 
 // If-else will be used when we don't know the result of the condition before itself. 
+
 // if(condition){
 // statement 1 /line 1
 // }else if(condition){
@@ -44,6 +45,7 @@ if (percentage >= 90) {
 }
 
 //2.nested if-else conditional statement 
+//inside the main condition another if called as nested if-else it may be if or else-if or else whatever
 
 //if(condition){
 // statement 1 /line 1

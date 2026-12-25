@@ -106,9 +106,11 @@ let empData: empInfo = {
 
 console.log(empData);
 
+//whenever we already stored the data just we want to use or retrieve the data
 console.log(empData.name);
 console.log(empData.address.city);
 
+//dynamically we have to provide keys while writing
 console.log(empData["name"]);
 console.log(empData["address"]["city"]);
 
@@ -121,14 +123,23 @@ let fruitsAndPrices: (string | number)[] = ["Apple", 100, "Banana", 200, "Orange
 console.log(fruitsAndPrices[2]);
 console.log(fruitsAndPrices[3]);
 
+let name: string[] = ["Apple", "Banana", "Orange"];
+let values: number[] = [100, 200, 150];
+let nnv: (string | number)[] = [["Apple",100], ["Banana", 200], ["Orange", 150]];
+console.log(nnv[1][1]);
+
 //Tuple => A tuple is an ordered array. 
 
 //Problem Statement : I want to store employee name, employee ID, and visa status within the array. 
 
 //Normal Array
+// In future if we want to add extra value we can add 
+//order  and size doesn't matter
 let empArray: (string | number | boolean)[] = [1234, "Bharath", true];
 
 //tuple
+// In future if we want to add extra value we can't add 
+//order and size matters
 let empTuple: [string, number, boolean] = ["Bharath", 1234, true];
 
 
@@ -138,7 +149,7 @@ let empTuple: [string, number, boolean] = ["Bharath", 1234, true];
 //1. Identify the duplicate code and separate the same from the actual program. 
 //2. Copy the duplicate code and add it inside the block or curly braces. 
 //3. Update unique name along with the keyword function to each and every block. 
-
+//we have to specify datatype to function name also by checking are we returning something
 
 
 function launchBrowserAndLogin(browser: string): void { //void represents no data returned / I don't want to store any data in this function variable. 
@@ -198,7 +209,7 @@ empIds.add(1234);
 console.log(empIds);
 
 //Map =>  Map represents a collection of key-value pairs. 
-
+//values not known earlier
 let empDataMap: Map<string, number | string | boolean> = new Map();
 empDataMap.set("id", 1234);
 empDataMap.set("name", "Bharath");

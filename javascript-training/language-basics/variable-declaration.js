@@ -8,6 +8,7 @@
 //In JavaScript, we can declare the variables by using three different keywords. 
 
 // 1. var /empty => `var` will it be used to store the data, which can be changed anytime (old) (avoid in ES6)
+//var acts like global variable
 // 2. let => `let` will be used to store the data, which can be changed any time, and it is going to store the data with block scope. (new)
 // 3. const => `const` will be used to store the data which cannot be changed later. 
 
@@ -31,7 +32,8 @@ a = 10; //Storing the value later when we declare the variable with `var`
 b = 20; //Storing the data later when we declare the variable with `let` 
 
 //2. Reassignment 
-// Reassignment is all about modifying the original value during the execution or runtime. 
+// Reassignment/updating is all about modifying the original value during the execution or runtime. 
+//here only we are modifying value
 
 a = 100; //Reassignment is possible when a variable is declared with `var`. 
 b = 200; //Reassignment is possible when a variable is declared with `let`. 
@@ -43,6 +45,7 @@ console.log(pi);
 
 //3. Redeclaration 
 // Redeclaration is all about declaring the variable once again to store different data. 
+//here we are redeclaring the variable also with different data
 
 var a = "Bharath"; //Redeclaration is possible when a variable is declared with `var`. 
 // let b = "Sarath" ; //Redeclaration is not possible when a variable is declared with `let`. 
@@ -52,6 +55,7 @@ var a = "Bharath"; //Redeclaration is possible when a variable is declared with 
 //Once we are going to store the data, where can we access this data? 
 
 //When we declare the variable with either `let` or `const`, it will act like a block-scoped variable. 
+//block scope means able to access inside the curly braces only.
 //When we declare the variable with `var`, it will act like a non-block-scoped variable. 
 
 

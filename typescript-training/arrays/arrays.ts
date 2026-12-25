@@ -19,15 +19,19 @@ fruits.pop();
 console.log(fruits);
 
 //5. Adding the additional value to the existing array at the beginning 
+//for unshift we need to specify value also what is going to add
 fruits.unshift("Mangos");
 console.log(fruits);
 
 //6. Deleting the existing value from the existing array at the beginning 
+//specifying value not required
 fruits.shift();
 console.log(fruits);
 
 //7. Adding or removing values from the existing array in the middle 
 //Syntax : array.splice(index, numberOfElementsToBeDeleted, valuesToBeAdded);
+//number of elements to be deleted is index of the element to be deleted before how many elements are their that count
+//to delete or replace the values in the middle
 fruits.splice(1,2,"Papaya", "Grapes");
 console.log(fruits);
 
@@ -39,7 +43,8 @@ console.log(fruits.indexOf("Papaya"));
 console.log(fruits.indexOf("Banana"));
 
 //9. Creating a new array by extracting part of the values from the existing array 
-console.log(fruits.slice(1,3));// slice(startIndex, endIndex+1);
+//to cut the array
+console.log(fruits.slice(1,3)); // slice(startIndex, endIndex+1);
 
 //10. Merge two different arrays and generate a new array. 
 let veggies : string[] = ["Tomato","Potato"];

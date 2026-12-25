@@ -8,12 +8,12 @@
 //2. Non-primitive data types (Mutable data types ) (Original value can be changed. )
 
 
-//Immutable data types  ---not changing
+//Immutable data types  ---not changing the original value
 // let a = 10;
 // a+10;
 // console.log(a);
 
-//Mutable datatypes  ---changing
+//Mutable datatypes  ---changing the original value
 // let empData = {
 //     "name" : "Bharath",
 //     "age" : 35
@@ -54,6 +54,7 @@ console.log(typeof lastName);
 console.log("Employee first name is " + firstName + ", and last name is " + lastName);
 
 //dynamic string using backticks
+//whatever the data changing frequently then we use backticks
 console.log(`Employee first name is ${firstName}, and last name is ${lastName}`);
 
 
@@ -83,8 +84,8 @@ let productInfo = {
 }
 
 console.log(productInfo);
-console.log(productInfo.countryOfOrigin);
-console.log(productInfo[countryOfOrigin]);
+console.log(productInfo.countryOfOrigin);//unhidden item
+console.log(productInfo[countryOfOrigin]);//hidden item i.e., symbol
 
 
 /*******************************************
@@ -104,6 +105,9 @@ console.log(empName);
 console.log(visaStatus);
 
 //after object
+//Use Object because the property names  like (name, age, city) are already known.
+//Even if the student changes, those properties remain the same.
+
 let empData = {
     "id": 1234,
     "name": "Bharath",
@@ -181,6 +185,7 @@ function getAccountInfo() {
 //Date => Date represents a specific point in time. 
 
 //Set =>  Set represents a collection of unique values. 
+//to dynamically store unique values
 let empIds = new Set();
 empIds.add(1234);
 empIds.add(1235);
@@ -190,6 +195,7 @@ empIds.add(1234);
 console.log(empIds);
 
 //Map =>  Map represents a collection of key-value pairs. 
+//Use Map because the keys are decided dynamically.
 
 let empDataMap = new Map();
 empDataMap.set("id", 1234);

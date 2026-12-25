@@ -16,6 +16,8 @@ let fruits: string[] = ["Apple", "Banana", "Orange"];
 // }
 
 //for..of loop
+//prints all the values from the array
+//it won't give us particular values only like that
 
 //syntax :
 
@@ -61,7 +63,8 @@ let empData: empInfo = {
 
 for (let key in empData) {
     console.log(key);
-    console.log(empData[key as keyof empInfo]);
+
+    console.log(empData[key as keyof empInfo]); // values
 }
 
 
@@ -76,12 +79,14 @@ for (let key in empData) {
 let i: number = 0;
 
 //while loop
+//minimum executions = 0
 // while(i>0){
 //     console.log(i);
 //     i++;
 // }
 
 //do-while loop
+//minimum executions = 1
 do {
     console.log(i);
     i++;
