@@ -46,13 +46,14 @@ logoutAndCloseBrowser();
 
 
 //5.Function with optional parameters 
-function empDetails(empId : number, empName:string , empAge?:number){ //? represents optional
+function empDetails(empId : number, empName:string , empAge?:number){ //    ? represents optional
     console.log(`Employee ID: ${empId}`);
     console.log(`Employee Name: ${empName}`);
     console.log(`Employee Age: ${empAge}`);
 }
 
 //6.Function with default parameters 
+    //here we provided boolean as false if we not call empVisaStatus it can take directly as false , if provided that is treated as empVisaStatus i.e., default parameters
 function empInfo(empId : number, empName:string , empVisaStatus:boolean=false){ 
     console.log(`Employee ID: ${empId}`);
     console.log(`Employee Name: ${empName}`);
