@@ -18,3 +18,15 @@
 //     "allowImportingTsExtensions": true,
 //     "noEmit": true,
 // }
+
+
+
+
+
+
+//modules are used to export any data from one file to another file
+//1.within the package.json we need to enable the modules
+//by default it will follows common old javascript package
+//you need to enable latest configuration by updating type as " modules "
+//2.you need to allow typescript extension files and you  need to update no emit as "true"
+//3.we need to use export ,import and default keywords

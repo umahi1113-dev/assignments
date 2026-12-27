@@ -1,0 +1,32 @@
+class Employee {
+    static {
+        console.log("Static block executed (i will exeute first");
+    }
+
+    //data members
+    static empId: number = 1234;
+    empName: string = "John Doe";
+    empSalary: number = 50000;
+
+    //methods 
+    employeeProject(): string {
+        let empProject: string = "Project A";
+        return empProject;
+    }
+
+    static employeeRole(): string {
+        let empRole: string = "Developer";
+        return empRole;
+    }
+
+}
+
+//Accessing the data from class
+// access the static assigned values before object
+console.log(Employee.empId);
+console.log(Employee.employeeRole());
+
+let obj = new Employee();
+console.log(obj.empName);
+console.log(obj.empSalary);
+console.log(obj.employeeProject());
